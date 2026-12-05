@@ -5,7 +5,7 @@ on:
 permissions:
   contents: read
 env:
-  WORKFLOW_KIT_REF: 20d0ccabcdd422c3865361d05e13e0c21278bb95
+  WORKFLOW_KIT_REF: c9b337c409c30f1cec858ce23461401ecb841f64
 concurrency:
   group: workflow-kit-${{ github.ref }}
   cancel-in-progress: true
